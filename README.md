@@ -22,7 +22,7 @@
 
 - ❤️ My passions are: **videogames, cinema and the gym**
 
-- 🖥️ Visit my portfolio **[here](https://matteocalvanico.github.io/PS3Portfolio/)**
+- 🖥️ Visit my portfolio **[here](https://calv.me/)**
 
 ## My Work Environment
 <p align="center">
